@@ -1,128 +1,509 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
-<meta charset="utf-8">
-<title>امتحان كيمياء – مهارات عليا – الباب الأول والثاني</title>
-<meta name="claude:search" content="امتحان كيمياء تفاعلي للصف الثالث الثانوي بالعربية: 40 سؤال اختيار من متعدد و5 أسئلة مقالية بمستوى مهارات عليا على العناصر الانتقالية والتحليل الكيميائي. فيه مؤقت وتصحيح تلقائي ونماذج إجابة.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap">
-<style>
-:root{--bg:#f6f7fb;--fg:#1d2433;--card:#fff;--mut:#5b6478;--acc:#0f6bd6;--ok:#13795b;--okb:#e3f5ee;--bad:#b42318;--badb:#fde8e6;--bd:#d9dde7;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151c;--fg:#e8ebf2;--card:#1b2030;--mut:#9aa3b8;--acc:#6fb0ff;--ok:#5fd3a8;--okb:#12332a;--bad:#ff8a80;--badb:#3a1a18;--bd:#2c3347;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#12151c;--fg:#e8ebf2;--card:#1b2030;--mut:#9aa3b8;--acc:#6fb0ff;--ok:#5fd3a8;--okb:#12332a;--bad:#ff8a80;--badb:#3a1a18;--bd:#2c3347;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.9 'Tajawal','Segoe UI',Tahoma,sans-serif}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
-.w{max-width:860px;margin:0 auto;padding:12px 14px 60px}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:1px solid var(--bd);padding:8px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-h1{font-size:19px;margin:14px 0 4px}h2{font-size:17px;margin:26px 0 8px;color:var(--acc)}
-.t{font-weight:700;font-size:18px;direction:ltr}.bar{height:5px;background:var(--bd);width:100%}.bar i{display:block;height:100%;width:0;background:var(--acc)}
-.c{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:10px 0}
-.q b.n{color:var(--acc)}
-label{display:block;padding:5px 10px;margin:4px 0;border:1px solid var(--bd);border-radius:8px;cursor:pointer}
-label.ok{background:var(--okb);border-color:var(--ok)}label.no{background:var(--badb);border-color:var(--bad)}
-.ex{display:none;margin-top:8px;font-size:14.5px;color:var(--mut)}.done .ex{display:block}
-button{font:inherit;background:var(--acc);color:#fff;border:0;border-radius:10px;padding:8px 18px;cursor:pointer}
-button.s{background:transparent;color:var(--acc);border:1px solid var(--acc)}
-details{margin-top:10px}summary{cursor:pointer;color:var(--acc);font-weight:700}
-.m{background:var(--okb);border-radius:8px;padding:8px 12px;margin-top:6px;font-size:15px}
-#res{display:none;text-align:center;font-size:20px;font-weight:700}
-sub,sup{font-size:.72em;line-height:0}
-.note{color:var(--mut);font-size:14px}
-</style>
+    <meta charset="utf-8">
+    <title>امتحان الكيمياء – الباب الأول والثانى</title>
+    <meta name="claude:search"
+        content="امتحان كيمياء تفاعلى للصف الثالث الثانوى بالعربية على بابى العناصر الانتقالية والتحليل الكيميائى، أسئلة اختيار من متعدد مع تصحيح تلقائى بعد التسليم وأسئلة مقالية متعددة الخطوات، بدون مؤقت. شبيه بنماذج الثانوية العامة المصرية.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap">
+    <style>
+        :root {
+            --bg: #f3f5fb;
+            --fg: #141b2d;
+            --card: #fff;
+            --mut: #5a6480;
+            --acc: #4f46e5;
+            --acc2: #06b6d4;
+            --ok: #0f8a5f;
+            --okb: #e2f6ee;
+            --bad: #c2261b;
+            --badb: #fdeceb;
+            --bd: #dfe3ee;
+            --sh: 0 6px 22px rgba(30, 40, 90, .08);
+            box-sizing: border-box;
+            padding-top: env(safe-area-inset-top, 0px);
+            padding-bottom: env(safe-area-inset-bottom, 0px)
+        }
+
+        @media (prefers-color-scheme:dark) {
+            :root:not([data-theme="light"]) {
+                --bg: #0e1220;
+                --fg: #e9ecf7;
+                --card: #171d31;
+                --mut: #9aa5c3;
+                --acc: #8b9bff;
+                --acc2: #22d3ee;
+                --ok: #4fd6a3;
+                --okb: #10332a;
+                --bad: #ff8f86;
+                --badb: #3a1c1f;
+                --bd: #283052;
+                --sh: 0 6px 22px rgba(0, 0, 0, .35);
+                color-scheme: dark
+            }
+        }
+
+        :root[data-theme="dark"] {
+            --bg: #0e1220;
+            --fg: #e9ecf7;
+            --card: #171d31;
+            --mut: #9aa5c3;
+            --acc: #8b9bff;
+            --acc2: #22d3ee;
+            --ok: #4fd6a3;
+            --okb: #10332a;
+            --bad: #ff8f86;
+            --badb: #3a1c1f;
+            --bd: #283052;
+            --sh: 0 6px 22px rgba(0, 0, 0, .35);
+            color-scheme: dark
+        }
+
+        html {
+            scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 70px)
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--fg);
+            font: 16px/1.95 'Tajawal', 'Segoe UI', Tahoma, sans-serif
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0 0 auto;
+            height: env(safe-area-inset-top, 0px);
+            background: var(--card);
+            z-index: 10
+        }
+
+        [hidden] {
+            display: none !important
+        }
+
+        header {
+            position: sticky;
+            top: env(safe-area-inset-top, 0px);
+            z-index: 9;
+            background: var(--card);
+            border-bottom: 1px solid var(--bd)
+        }
+
+        .hb {
+            max-width: 840px;
+            margin: 0 auto;
+            padding: 9px 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px
+        }
+
+        .hb b {
+            font-weight: 800;
+            flex: 1
+        }
+
+        #pc {
+            font-weight: 700;
+            color: var(--acc);
+            direction: ltr
+        }
+
+        .bar {
+            height: 5px;
+            background: var(--bd)
+        }
+
+        .bar i {
+            display: block;
+            height: 100%;
+            width: 0;
+            background: linear-gradient(90deg, var(--acc), var(--acc2));
+            transition: width .25s
+        }
+
+        button {
+            font: inherit;
+            font-weight: 700;
+            border: 0;
+            border-radius: 10px;
+            padding: 7px 16px;
+            cursor: pointer;
+            background: var(--acc);
+            color: #fff
+        }
+
+        button.s {
+            background: transparent;
+            color: var(--acc);
+            border: 1.5px solid var(--acc)
+        }
+
+        .w {
+            max-width: 840px;
+            margin: 0 auto;
+            padding: 14px 14px 70px
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #312e81, #4f46e5 55%, #06b6d4);
+            color: #fff;
+            border-radius: 20px;
+            padding: 26px 22px;
+            margin: 6px 0 10px;
+            box-shadow: var(--sh)
+        }
+
+        .hero h1 {
+            margin: 0 0 6px;
+            font-size: 27px;
+            font-weight: 800
+        }
+
+        .hero p {
+            margin: 0 0 14px;
+            opacity: .92
+        }
+
+        .chips span {
+            display: inline-block;
+            background: rgba(255, 255, 255, .18);
+            border: 1px solid rgba(255, 255, 255, .3);
+            border-radius: 999px;
+            padding: 2px 14px;
+            margin: 0 0 6px 6px;
+            font-size: 14px
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 800;
+            margin: 30px 0 4px;
+            display: flex;
+            align-items: center;
+            gap: 10px
+        }
+
+        h2::before {
+            content: "";
+            width: 6px;
+            height: 24px;
+            border-radius: 4px;
+            background: linear-gradient(var(--acc), var(--acc2))
+        }
+
+        .sub {
+            color: var(--mut);
+            font-size: 14px;
+            margin: 0 0 6px
+        }
+
+        .c {
+            background: var(--card);
+            border: 1px solid var(--bd);
+            border-radius: 16px;
+            padding: 16px 16px 10px;
+            margin: 14px 0;
+            box-shadow: var(--sh)
+        }
+
+        .h {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start
+        }
+
+        .n {
+            flex: none;
+            min-width: 36px;
+            height: 36px;
+            padding: 0 6px;
+            border-radius: 11px;
+            display: grid;
+            place-items: center;
+            background: var(--acc);
+            color: #fff;
+            font-weight: 800
+        }
+
+        .t {
+            flex: 1;
+            font-weight: 500;
+            padding-top: 2px
+        }
+
+        .nt {
+            margin: 10px 0 4px;
+            padding: 6px 12px;
+            border-radius: 10px;
+            background: var(--bg);
+            border-right: 4px solid var(--acc2);
+            font-size: 14.5px;
+            color: var(--mut)
+        }
+
+        .nt b {
+            color: var(--fg)
+        }
+
+        .o {
+            position: relative;
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            padding: 9px 12px;
+            margin: 8px 0;
+            border: 1.5px solid var(--bd);
+            border-radius: 12px;
+            cursor: pointer;
+            transition: .15s
+        }
+
+        .o:hover {
+            border-color: var(--acc)
+        }
+
+        .o input {
+            position: absolute;
+            opacity: 0;
+            pointer-events: none
+        }
+
+        .o i {
+            flex: none;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: var(--bg);
+            font: 700 14px/1 'Tajawal', sans-serif;
+            font-style: normal;
+            color: var(--mut)
+        }
+
+        .o span {
+            flex: 1;
+            padding-top: 1px
+        }
+
+        .o.sel {
+            border-color: var(--acc);
+            background: rgba(99, 102, 241, .09)
+        }
+
+        .o.sel i {
+            background: var(--acc);
+            color: #fff
+        }
+
+        .o.ok {
+            border-color: var(--ok);
+            background: var(--okb)
+        }
+
+        .o.ok i {
+            background: var(--ok);
+            color: #fff
+        }
+
+        .o.no {
+            border-color: var(--bad);
+            background: var(--badb)
+        }
+
+        .o.no i {
+            background: var(--bad);
+            color: #fff
+        }
+
+        .done .o {
+            cursor: default
+        }
+
+        .ex {
+            display: none;
+            margin: 10px 0 6px;
+            padding: 9px 12px;
+            border-radius: 10px;
+            background: var(--bg);
+            color: var(--mut);
+            font-size: 15px
+        }
+
+        .done .ex {
+            display: block
+        }
+
+        .p {
+            margin: 8px 0;
+            padding-right: 4px
+        }
+
+        .f {
+            direction: ltr;
+            unicode-bidi: isolate;
+            font-family: 'Cambria Math', 'Times New Roman', serif;
+            font-size: 1.05em
+        }
+
+        sub,
+        sup {
+            font-size: .7em;
+            line-height: 0
+        }
+
+        #res {
+            text-align: center;
+            background: var(--card);
+            border: 1px solid var(--bd);
+            border-radius: 20px;
+            padding: 24px 16px;
+            margin: 24px 0;
+            box-shadow: var(--sh)
+        }
+
+        #sc {
+            font-size: 44px;
+            font-weight: 800;
+            color: var(--acc);
+            direction: ltr
+        }
+
+        .rb {
+            height: 10px;
+            border-radius: 9px;
+            background: var(--bd);
+            overflow: hidden;
+            max-width: 340px;
+            margin: 8px auto 16px
+        }
+
+        .rb i {
+            display: block;
+            height: 100%;
+            width: 0;
+            background: linear-gradient(90deg, var(--acc), var(--acc2))
+        }
+
+        #mp {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            justify-content: center;
+            margin-bottom: 16px
+        }
+
+        #mp a {
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            display: grid;
+            place-items: center;
+            text-decoration: none;
+            font-weight: 700;
+            background: var(--bg);
+            color: var(--mut);
+            border: 1.5px solid var(--bd)
+        }
+
+        #mp a.ok {
+            background: var(--okb);
+            color: var(--ok);
+            border-color: var(--ok)
+        }
+
+        #mp a.no {
+            background: var(--badb);
+            color: var(--bad);
+            border-color: var(--bad)
+        }
+
+        @media (max-width:520px) {
+            .hero h1 {
+                font-size: 22px
+            }
+
+            .c {
+                padding: 14px 12px 8px
+            }
+        }
+    </style>
 </head>
+
 <body>
-<header><div><b>امتحان الكيمياء – مهارات عليا</b> <span class="note">(الباب 1 + الباب 2)</span></div><div class="t" id="tm">03:00:00</div><button class="s" id="th">وضع داكن/فاتح</button></header>
-<div class="bar"><i id="pb"></i></div>
-<div class="w" id="app">
-<h1>الصف الثالث الثانوي – كيمياء</h1>
-<p class="note">الدرجة الكلية 100: القسم الأول 40 سؤال اختيار من متعدد × 1.5 = 60 درجة، القسم الثاني 5 أسئلة مقالية × 8 = 40 درجة. الزمن 3 ساعات. المقرر: الباب الأول (العناصر الانتقالية) والباب الثاني (التحليل الكيميائي). الكتل الذرية المستخدمة: H=1, C=12, O=16, Na=23, S=32, Cl=35.5, K=39, Ca=40, Cr=52, Fe=56, Ba=137, Ag=108 (ما لم يُذكر غير ذلك). حجم المول من الغاز في STP = 22.4 L.</p>
-<div id="mcq"></div>
-<div class="c" style="text-align:center"><button id="sub">تسليم القسم الأول وعرض النتيجة</button></div>
-<div class="c" id="res"></div>
-<h2>القسم الثاني: الأسئلة المقالية (40 درجة)</h2>
-<p class="note">حاول الحل على ورقة أولًا، ثم افتح نموذج الإجابة وقارن خطوات الحل.</p>
-<div id="ess"></div>
-</div>
-<script>
-const f=s=>s.replace(/\^([^^]+)\^/g,'<sup>$1</sup>').replace(/_([^_]+)_/g,'<sub>$1</sub>');
-const Q=[
-["عنصر انتقالي من السلسلة الأولى، أيونه الثلاثي X^3+^ يحتوي المستوى 3d فيه على 5 إلكترونات مفردة. العدد الذري للعنصر X يساوي:","24|25|26|27",2,"X^3+^ = 3d^5^ ← الذرة 3d^6^ 4s^2^ = Fe (26). أما Mn^3+^ فتوزيعه 3d^4^."],
-["أي أزواج الأيونات التالية متساوية في عدد الإلكترونات المفردة؟","Fe^2+^ , Mn^2+^|Ni^2+^ , Cu^2+^|Cr^3+^ , Co^2+^|Ti^3+^ , V^3+^",2,"Cr^3+^ (3d^3^) = 3 ، Co^2+^ (3d^7^) = 3. الأزواج الأخرى: 4/5 ، 2/1 ، 1/2."],
-["أي الأيونات التالية يكون محلوله المائي عديم اللون وفي الوقت نفسه دايامغناطيسي؟","Ti^3+^|Cu^2+^|Mn^2+^|Zn^2+^",3,"Zn^2+^ = 3d^10^ مكتمل: لا إلكترونات مفردة ولا انتقال d–d."],
-["Cu^+^ (3d^10^) أكثر استقرارًا إلكترونيًا من Cu^2+^ (3d^9^)، ومع ذلك Cu^2+^ هو الأشهر في المحاليل المائية. السبب الأدق:","الطاقة الثانية للتأين للنحاس أقل من الأولى|ارتفاع طاقة التميؤ لأيون Cu^2+^ تعوّض ارتفاع طاقة التأين الثانية|Cu^+^ يحتوي على إلكترونات مفردة|نصف قطر Cu^2+^ أكبر من Cu^+^",1,"التميؤ القوي لـ Cu^2+^ (شحنة أعلى ونصف قطر أصغر) يعوّض الطاقة اللازمة لنزع الإلكترون الثاني."],
-["في الفرن العالي، كتلة CO اللازمة لاختزال 1 kg من Fe_2_O_3_ النقي كليًا إلى حديد تساوي:","175 g|262.5 g|525 g|1050 g",2,"Fe_2_O_3_ + 3CO → 2Fe + 3CO_2_ ؛ 1000/160 = 6.25 mol ← CO = 18.75 mol × 28 = 525 g."],
-["خام حديد كتلته 500 kg يحتوي على 12% SiO_2_ (Si=28). كتلة CaCO_3_ اللازمة لتحويل كل السيليكا إلى خبث CaSiO_3_ تساوي:","50 kg|100 kg|120 kg|60 kg",1,"SiO_2_ = 60 kg = 1 kmol ← CaO 1 kmol ← CaCO_3_ 1 kmol = 100 kg."],
-["عولج 23.2 g من Fe_3_O_4_ (232) بـ HCl مخفف ساخن. كتلة FeCl_3_ الناتجة (162.5) تساوي:","16.25 g|32.5 g|48.75 g|65 g",1,"Fe_3_O_4_ + 8HCl → FeCl_2_ + 2FeCl_3_ + 4H_2_O ؛ 0.1 mol ← 0.2 mol FeCl_3_ = 32.5 g."],
-["قطعتان من الحديد، إحداهما مجلفنة (خارصين) والأخرى مقصدرة (قصدير)، حدث خدش عميق في كلتيهما في هواء رطب. العبارة الصحيحة:","كلتاهما تحمي الحديد لأن الغطاء يمنع وصول الأكسجين|يصدأ الحديد في المجلفن أسرع لأن Zn أقل نشاطًا من Fe|يتآكل Zn أولًا في المجلفن بينما يصدأ الحديد في المقصدر أسرع من الحديد المكشوف|يصدأ الحديد في الاثنين بنفس المعدل",2,"Zn أنشط من Fe فيتأكسد بدلًا منه، أما Sn أقل نشاطًا فيصير Fe هو الأنود ويتآكل أسرع."],
-["سُخّن 27.8 g من FeSO_4_.7H_2_O (278) بشدة حتى تحلل تمامًا إلى Fe_2_O_3_ وغازين. كتلة Fe_2_O_3_ الناتجة:","4 g|8 g|16 g|2.78 g",1,"0.1 mol FeSO_4_ ← 0.05 mol Fe_2_O_3_ × 160 = 8 g."],
-["أي الأزواج التالية (مادة – عملية تحفزها) غير صحيح؟","Fe – تحضير النشادر بطريقة هابر|V_2_O_5_ – تحضير H_2_SO_4_ بطريقة التلامس|Ni – هدرجة الزيوت|MnO_2_ – أكسدة النشادر في طريقة أوستفالد",3,"أوستفالد يستخدم Pt/Rh ؛ MnO_2_ يحفز تحلل KClO_3_."],
-["بالثرمايت: Cr_2_O_3_ + 2Al → 2Cr + Al_2_O_3_. كتلة الخام المحتوي على 76% Cr_2_O_3_ (152) اللازمة لإنتاج 52 g من Cr تساوي:","76 g|100 g|152 g|50 g",1,"52 g Cr = 1 mol ← 0.5 mol Cr_2_O_3_ = 76 g نقي ← 76/0.76 = 100 g خام."],
-["الترتيب التصاعدي الصحيح للصفة الحمضية لأكاسيد المنجنيز:","MnO < Mn_2_O_7_ < MnO_2_|MnO_2_ < MnO < Mn_2_O_7_|MnO < MnO_2_ < Mn_2_O_7_|Mn_2_O_7_ < MnO_2_ < MnO",2,"تزداد الحمضية بزيادة عدد التأكسد: MnO قاعدي، MnO_2_ أمفوتيري، Mn_2_O_7_ حمضي."],
-["أيون انتقالي عالي البرم عزمه المغناطيسي 4.9 BM (μ = √n(n+2)). الأيون المحتمل:","Mn^2+^|Fe^2+^|Co^2+^|Cu^2+^",1,"√24 = 4.9 ← n = 4 ← Fe^2+^ (3d^6^). Mn^2+^: 5.92 ، Co^2+^: 3.87 ، Cu^2+^: 1.73."],
-["عند تفاعل 5.6 g من الحديد مع فائض من H_2_SO_4_ المركز الساخن، حجم SO_2_ الناتج في STP:","2.24 L|3.36 L|1.12 L|4.48 L",1,"2Fe + 6H_2_SO_4_ → Fe_2_(SO_4_)_3_ + 3SO_2_ + 6H_2_O ؛ 0.1 mol Fe ← 0.15 mol SO_2_ = 3.36 L."],
-["أي الخامات التالية أعلى نسبة مئوية للحديد؟","FeCO_3_|FeS_2_|Fe_2_O_3_|Fe_3_O_4_",3,"FeCO_3_ 48.3% ، FeS_2_ 46.7% ، Fe_2_O_3_ 70% ، Fe_3_O_4_ 72.4%."],
-["عدد العناصر التي يحتوي مستوى تكافؤها الخارجي على 4s^2^ من عناصر السلسلة الانتقالية الأولى (Ti → Cu):","5|6|7|8",1,"Ti, V, Mn, Fe, Co, Ni = 6 ؛ أما Cr و Cu فلهما 4s^1^."],
-["كتلة K_2_Cr_2_O_7_ (294) اللازمة لأكسدة 0.3 mol من Fe^2+^ إلى Fe^3+^ في وسط حمضي:","4.9 g|14.7 g|29.4 g|88.2 g",1,"Cr_2_O_7_^2-^ + 6Fe^2+^ + 14H^+^ → 2Cr^3+^ + 6Fe^3+^ + 7H_2_O ؛ 0.05 mol × 294 = 14.7 g."],
-["أي الهيدروكسيدات التالية يذوب في الزيادة من NaOH مكونًا محلولًا أخضر؟","Fe(OH)_3_|Cu(OH)_2_|Cr(OH)_3_|Ni(OH)_2_",2,"Cr(OH)_3_ أمفوتيري ويعطي أيون الكرومات (III) الأخضر."],
-["الاختيار الصحيح للألوان في المحاليل المائية:","Cu^2+^ أزرق ، Fe^3+^ أخضر شاحب|Ni^2+^ أخضر ، Co^2+^ وردي|Mn^2+^ أخضر ، Cr^3+^ وردي|Fe^2+^ أصفر ، Cu^2+^ عديم اللون",1,"Fe^3+^ أصفر مائل للبني ، Fe^2+^ أخضر شاحب ، Mn^2+^ وردي باهت."],
-["رتّب تصاعديًا حسب نسبة الكربون:","الحديد المطاوع < الصلب الطري < الصلب الصلد < حديد الزهر|الصلب الطري < الحديد المطاوع < حديد الزهر < الصلب الصلد|حديد الزهر < الصلب الصلد < الصلب الطري < الحديد المطاوع|الصلب الصلد < الحديد المطاوع < الصلب الطري < حديد الزهر",0,"المطاوع ≈ 0.1–0.25% ، الطري ≈ 0.2–0.5% ، الصلد ≈ 0.5–1.5% ، الزهر ≈ 3–4.5%."],
-["مخلوط صلب من Na_2_CO_3_ و Na_2_SO_3_ أُضيف إليه HCl المخفف. أنسب طريقة لإثبات وجود الكربونات:","تمرير الغاز مباشرة في ماء الجير|تمرير الغاز أولًا في KMnO_4_ المحمض ثم في ماء الجير|تمرير الغاز على ورقة مبللة بخلات الرصاص II|إضافة BaCl_2_ للمخلوط الأصلي",1,"SO_2_ أيضًا يعكّر ماء الجير؛ KMnO_4_ المحمض يمتص SO_2_ فيزول لونه ولا يتأثر CO_2_."],
-["ملح أعطى لونًا بنيًا فور إضافة FeSO_4_ و H_2_SO_4_ المخفف (على البارد) دون حمض مركز. الأيون المحتمل:","NO_3_^-^|NO_2_^-^|Br^-^|CH_3_COO^-^",1,"النيتريت يتفاعل مع حمض مخفف فيتصاعد NO فيكوّن مع Fe^2+^ المعقد البني مباشرة، أما النترات فتحتاج حمضًا مركزًا (الحلقة البنية)."],
-["ملح يتفاعل مع H_2_SO_4_ المركز الساخن ويعطي خليط غازات، أحدها يعكّر ماء الجير والآخر يحترق بلهب أزرق. الأيون:","CO_3_^2-^|HCO_3_^-^|C_2_O_4_^2-^|S_2_O_3_^2-^",2,"C_2_O_4_^2-^ → CO + CO_2_ + H_2_O (بنزع الماء)."],
-["محلول ملح أعطى مع AgNO_3_ راسبًا أصفر باهتًا يذوب جزئيًا في NH_4_OH المركز، ومع H_2_SO_4_ المركز أبخرة بنية محمرة. الأيون:","Cl^-^|Br^-^|I^-^|SO_4_^2-^",1,"AgBr أصفر باهت ويذوب جزئيًا ؛ والأبخرة البنية Br_2_."],
-["غاز ناتج من تفاعل ملح مع HCl المخفف له رائحة البيض الفاسد. الكاشف الذي يميّزه عن SO_2_ هو:","ورقة مبللة بخلات الرصاص II تسود|ورقة مبللة بثنائي كرومات البوتاسيوم المحمضة تخضر|ماء الجير|ورقة عباد شمس زرقاء",0,"H_2_S يكوّن PbS أسود ؛ أما ثنائي الكرومات فيخضر مع الغازين (كلاهما مختزل)، وماء الجير وعباد الشمس لا يفرقان."],
-["محلول يحتوي Ag^+^ و Cu^2+^ و Fe^3+^ و Zn^2+^. أُضيف HCl فترسب A ، ثم H_2_S في الرشيح فترسب B ، ثم بعد الغليان NH_4_Cl و NH_4_OH فترسب C ، ثم H_2_S في الرشيح القلوي فترسب D. الرواسب A,B,C,D بالترتيب:","AgCl , CuS , Fe(OH)_3_ , ZnS|AgCl , Fe(OH)_3_ , CuS , ZnS|CuS , AgCl , ZnS , Fe(OH)_3_|AgCl , ZnS , Fe(OH)_3_ , CuS",0,"الفضة تترسب كلوريد، النحاس كبريتيد في وسط حمضي، الحديد III هيدروكسيد في الوسط القلوي الضعيف، والخارصين كبريتيد في الوسط القلوي."],
-["راسبان أبيضان: PbCl_2_ و AgCl. التجربة التي تميز بينهما:","إضافة NH_4_OH: يذوب AgCl بينما لا يذوب PbCl_2_|إضافة HNO_3_ المخفف: يذوب AgCl فقط|إضافة ماء بارد: يذوب PbCl_2_ فقط|إضافة NaCl: يذوب AgCl فقط",0,"AgCl يكوّن المعقد [Ag(NH_3_)_2_]Cl الذائب ؛ و PbCl_2_ يذوب في الماء الساخن لا البارد."],
-["عند إضافة NaOH قطرة قطرة لمحلول ملح تكوّن راسب أبيض ذاب في الزيادة، كما ذاب الراسب أيضًا في الزيادة من NH_4_OH. الكاتيون:","Al^3+^|Zn^2+^|Mg^2+^|Pb^2+^",1,"Zn(OH)_2_ يذوب في NaOH وفي NH_4_OH (معقد أمين)، أما Al(OH)_3_ و Pb(OH)_2_ فلا يذوبان في NH_4_OH."],
-["عند اختبار اللهب لملح بوتاسيوم ملوث بأثر من الصوديوم يُنظر إلى اللهب من خلال زجاج أزرق كوبالتي لأنه:","يمتص اللون الأصفر للصوديوم فيظهر البنفسجي للبوتاسيوم|يزيد شدة لهب البوتاسيوم|يحوّل Na^+^ إلى ذرات Na|يمتص البنفسجي فيظهر الأصفر",0,"اللون الأصفر للصوديوم شديد ويحجب لون البوتاسيوم."],
-["ملح أعطى مع AgNO_3_ راسبًا أصفرًا لا يذوب في NH_4_OH، وعند تسخينه مع H_2_SO_4_ المركز تصاعدت أبخرة بنفسجية. دور H_2_SO_4_ المركز هنا:","عامل مؤكسد|عامل مختزل|وسط حمضي فقط|عامل نازع للماء",0,"I^-^ → I_2_ (يتأكسد) و H_2_SO_4_ يختزل فهو المؤكسد."],
-["25 mL من NaOH تعادلت تمامًا مع 20 mL من H_2_SO_4_ 0.1 M. تركيز NaOH:","0.08 M|0.16 M|0.32 M|0.2 M",1,"(0.1×20)/1 = (M×25)/2 ← M = 0.16 M."],
-["25 mL من محلول Na_2_CO_3_ استهلكت 20 mL من HCl 0.1 M للتعادل الكامل. كتلة Na_2_CO_3_ (106) في 250 mL من المحلول:","0.53 g|1.06 g|2.12 g|0.106 g",1,"2 mmol HCl ← 1 mmol Na_2_CO_3_ في 25 mL ← 10 mmol في 250 mL = 1.06 g."],
-["2 g من NaOH غير نقي أُذيبت في 250 mL، وتعادل 25 mL منه مع 20 mL من HCl 0.2 M. نسبة نقاء NaOH (40):","40%|64%|80%|100%",2,"4 mmol في 25 mL ← 40 mmol في 250 mL = 1.6 g ← 80%."],
-["يُخلط 100 mL من H_2_SO_4_ 0.2 M مع 150 mL من NaOH 0.2 M. تركيز H^+^ المتبقي (الحجوم تجمع):","0.02 M|0.04 M|0.08 M|0.1 M",1,"H^+^ = 40 mmol ، OH^-^ = 30 mmol ← تبقى 10 mmol في 250 mL = 0.04 M."],
-["في معايرة CH_3_COOH مع NaOH، الاختيار الصحيح:","الميثيل البرتقالي لأن نقطة التكافؤ حمضية|الفينولفثالين لأن الملح الناتج قاعدي التأثير (pH > 7)|عباد الشمس لأن pH = 7 عند التكافؤ|أي دليل مناسب لأن التفاعل متعادل تمامًا",1,"ملح CH_3_COONa يتميأ ويعطي وسطًا قاعديًا فيناسبه الفينولفثالين."],
-["10 mL من الخل خُففت إلى 100 mL ، ثم عُيّر 20 mL من المخفف بـ 15 mL من NaOH 0.1 M. تركيز CH_3_COOH (60) في الخل الأصلي بوحدة g/L:","4.5|22.5|45|90",2,"المخفف = 0.075 M ← الأصلي 0.75 M × 60 = 45 g/L."],
-["2.86 g من Na_2_CO_3_.xH_2_O سُخّنت حتى ثبات الكتلة فبقي 1.06 g. قيمة x:","5|7|10|12",2,"Na_2_CO_3_ = 0.01 mol ، الماء 1.80 g = 0.1 mol ← x = 10."],
-["1.33 g من خليط NaCl و KCl (74.5) عولج بفائض AgNO_3_ فترسب 2.87 g AgCl (143.5). نسبة NaCl في الخليط:","22%|44%|50%|56%",1,"n AgCl = 0.02 ← x + y = 0.02 ، 58.5x + 74.5y = 1.33 ← x = 0.01 ← 0.585 g = 44%."],
-["1.00 g من BaCl_2_.2H_2_O (244) غير نقي أُذيبت وأُضيف فائض H_2_SO_4_ فترسب 0.933 g BaSO_4_ (233). نسبة النقاء:","85.4%|88.9%|97.6%|100%",2,"0.933/233 = 0.004 mol ← 0.976 g ← 97.6%."],
-["10 g من خليط NaHCO_3_ و Na_2_CO_3_ سُخّن حتى ثبات الكتلة فنقصت 1.55 g. نسبة NaHCO_3_ (84):","21%|42%|58%|84%",1,"2NaHCO_3_ → Na_2_CO_3_ + CO_2_ + H_2_O ؛ كل 168 g تفقد 62 g ← m = 1.55×168/62 = 4.2 g = 42%."]
-];
-const E=[
-["ثلاثة عناصر من السلسلة الانتقالية الأولى: أيون X^2+^ فيه 5 إلكترونات مفردة ، والذرة Y توزيعها الخارجي 3d^10^ 4s^1^ ، وأيون Z^3+^ توزيعه 3d^3^.<br>(أ) حدّد X و Y و Z واكتب التوزيع الإلكتروني الكامل لكل ذرة واستنتج العدد الذري. (ب) احسب العزم المغناطيسي لـ X^2+^ و Z^3+^. (ج) فسّر لماذا أعلى حالة تأكسد لـ X (+7) أكبر منها لـ Y رغم أن Y أعلى عددًا ذريًا. (د) لماذا محلول Y^2+^ ملون بينما محلول Zn^2+^ عديم اللون؟",
-"<b>(أ)</b> X = Mn (25): 1s^2^ 2s^2^ 2p^6^ 3s^2^ 3p^6^ 3d^5^ 4s^2^ ← Mn^2+^ = 3d^5^ (5 مفردة).<br>Y = Cu (29): ...3d^10^ 4s^1^ (شذوذ لاكتمال 3d).<br>Z = Cr (24): ...3d^5^ 4s^1^ ← Cr^3+^ = 3d^3^ (فقد 4s^1^ + 2e من 3d).<br><b>(ب)</b> μ = √n(n+2): Mn^2+^ (n=5) = √35 = 5.92 BM ؛ Cr^3+^ (n=3) = √15 = 3.87 BM.<br><b>(ج)</b> Mn: كل إلكترونات 3d^5^ 4s^2^ (7 إلكترونات) متاحة للمشاركة (KMnO_4_). في Cu تزداد شحنة النواة الفعالة وتصبح إلكترونات 3d^10^ شديدة الارتباط ومستقرة فلا يتجاوز +2 (نادرًا +3).<br><b>(د)</b> Cu^2+^ = 3d^9^ به مستوى d غير مكتمل وإلكترون مفرد ← انتقال d–d بامتصاص جزء من الضوء المرئي فيظهر اللون المكمل (أزرق). Zn^2+^ = 3d^10^ مكتمل ← لا مستويات d فارغة ← لا امتصاص ← عديم اللون."],
-["خام حديد كتلته 1 طن (1000 kg) يحتوي على 80% Fe_2_O_3_ و10% SiO_2_ والباقي شوائب خاملة. اختُزل 90% فقط من Fe_2_O_3_ في الفرن العالي بغاز CO (Si=28).<br>(أ) كتلة الحديد الناتج. (ب) حجم CO اللازم في STP. (ج) كتلة CaCO_3_ اللازمة لإزالة كل السيليكا وكتلة الخبث CaSiO_3_ الناتجة. (د) اكتب المعادلات المتتابعة لاختزال Fe_2_O_3_ مع تفسير تغير المنتج في مناطق الفرن من أعلى لأسفل.",
-"<b>(أ)</b> Fe_2_O_3_ = 800 kg ÷ 160 = 5 kmol ← المختزل 4.5 kmol ← Fe = 9 kmol × 56 = <b>504 kg</b>.<br><b>(ب)</b> Fe_2_O_3_ + 3CO → 2Fe + 3CO_2_ ← CO = 13.5 kmol × 22.4 = <b>302.4 m^3^</b>.<br><b>(ج)</b> SiO_2_ = 100 kg ÷ 60 = 1.667 kmol ← CaCO_3_ → CaO + CO_2_ ، CaO + SiO_2_ → CaSiO_3_ ← CaCO_3_ = 1.667 × 100 = <b>166.7 kg</b> ، الخبث = 1.667 × 116 = <b>193.3 kg</b>.<br><b>(د)</b> 3Fe_2_O_3_ + CO → 2Fe_3_O_4_ + CO_2_ (منطقة علوية أقل حرارة) ← Fe_3_O_4_ + CO → 3FeO + CO_2_ ← FeO + CO → Fe + CO_2_ (منطقة سفلية أعلى حرارة). كل خطوة تحتاج درجة حرارة أعلى للوصول لأقل حالة تأكسد، وCO يتكوّن من C + O_2_ → CO_2_ ثم CO_2_ + C → 2CO."],
-["مركب A بلوري أخضر يذوب في الماء. (1) أُضيف NaOH لمحلوله فتكوّن راسب أخضر باهت B تحوّل في الهواء إلى راسب بني محمر C. (2) سُخّن A بشدة فتحوّل إلى مادة صلبة بنية محمرة D وانطلق غازان: E يحوّل ثنائي الكرومات المحمضة من البرتقالي للأخضر، و F يعطي راسبًا أبيض مع BaCl_2_.<br>(أ) اكتب صيغ A – F. (ب) اكتب معادلات تكوين B و C وتسخين A (مع فقد ماء التبلور أولًا). (ج) لـ 5.56 g من A احسب كتلة D وعدد مولات كل من E و F (A كتلته المولية 278). (د) فسّر تغير لون B في الهواء بدلالة عدد التأكسد، واذكر كاشفًا آخر يميّز Fe^2+^ عن Fe^3+^.",
-"<b>(أ)</b> A = FeSO_4_.7H_2_O ؛ B = Fe(OH)_2_ ؛ C = Fe(OH)_3_ ؛ D = Fe_2_O_3_ ؛ E = SO_2_ ؛ F = SO_3_.<br><b>(ب)</b> FeSO_4_ + 2NaOH → Fe(OH)_2_↓ + Na_2_SO_4_ ؛ 4Fe(OH)_2_ + O_2_ + 2H_2_O → 4Fe(OH)_3_ ؛ FeSO_4_.7H_2_O → FeSO_4_ + 7H_2_O ثم 2FeSO_4_ → Fe_2_O_3_ + SO_2_ + SO_3_ (بالتسخين الشديد).<br><b>(ج)</b> n = 5.56 ÷ 278 = 0.02 mol ← Fe_2_O_3_ = 0.01 mol = <b>1.6 g</b> ؛ SO_2_ = <b>0.01 mol</b> ؛ SO_3_ = <b>0.01 mol</b>.<br><b>(د)</b> Fe من +2 إلى +3 (أكسدة بواسطة O_2_). التمييز: K_3_[Fe(CN)_6_] يعطي راسبًا أزرق داكنًا مع Fe^2+^ ، و KSCN يعطي لونًا أحمر دمويًا مع Fe^3+^."],
-["ملح A أبيض متبلر يذوب في الماء: (1) سُخّن مع NaOH فتصاعد غاز نفّاذ يزرّق ورقة عباد الشمس الحمراء المبللة ويكوّن دخانًا أبيض مع ساق مبللة بـ HCl. (2) محلوله + BaCl_2_ → راسب أبيض لا يذوب في HCl المخفف. (3) محلوله + NaOH قطرة قطرة → راسب أبيض جيلاتيني ذاب في الزيادة، وراسب مماثل لم يذب في زيادة NH_4_OH. (4) لا يعطي لونًا للهب.<br>(أ) استنتج الأيونات في A مع استبعاد Zn^2+^ و Mg^2+^ و Pb^2+^. (ب) اكتب المعادلات الأيونية للتجارب (1) – (3). (ج) إذا كان A هو NH_4_Al(SO_4_)_2_.12H_2_O (453) فاحسب كتلة الراسب في (2) من 4.53 g (Ba=137). (د) ما فائدة اختبار عدم ذوبان الراسب في HCl؟",
-"<b>(أ)</b> (1) NH_4_^+^ ؛ (2) SO_4_^2-^ ؛ (3) Al^3+^. استبعاد Zn^2+^: راسبه يذوب في زيادة NH_4_OH. استبعاد Mg^2+^: Mg(OH)_2_ لا يذوب في زيادة NaOH. استبعاد Pb^2+^: A يذوب في الماء وهو كبريتات، بينما PbSO_4_ لا يذوب.<br><b>(ب)</b> NH_4_^+^ + OH^-^ → NH_3_↑ + H_2_O (بالتسخين) ؛ Ba^2+^ + SO_4_^2-^ → BaSO_4_↓ ؛ Al^3+^ + 3OH^-^ → Al(OH)_3_↓ ثم Al(OH)_3_ + OH^-^ → [Al(OH)_4_]^-^.<br><b>(ج)</b> n = 4.53 ÷ 453 = 0.01 mol ← SO_4_^2-^ = 0.02 mol ← BaSO_4_ = 0.02 × 233 = <b>4.66 g</b>.<br><b>(د)</b> BaCO_3_ و BaSO_3_ بيضاء أيضًا لكنهما تذوبان في HCl المخفف، فعدم الذوبان يثبت SO_4_^2-^ ويستبعد CO_3_^2-^ و SO_3_^2-^."],
-["عينة 2.50 g من صودا الغسيل التجارية (Na_2_CO_3_ + شوائب من NaCl فقط) أُذيبت وخُففت إلى 250 mL. (1) 25 mL استهلكت 22.5 mL من HCl 0.2 M بوجود الميثيل البرتقالي. (2) 25 mL أخرى أُضيف لها فائض من HNO_3_ ثم AgNO_3_ فترسب 0.0287 g من راسب.<br>(أ) احسب نسبة نقاء Na_2_CO_3_ (106). (ب) حدّد الراسب وكتلة NaCl في العينة وتحقق من اتساق النتائج. (ج) لماذا الميثيل البرتقالي وليس الفينولفثالين؟ (د) لماذا HNO_3_ قبل AgNO_3_ وليس HCl؟ (Ag=108)",
-"<b>(أ)</b> n HCl = 0.2 × 0.0225 = 4.5 mmol ← Na_2_CO_3_ = 2.25 mmol في 25 mL ← 22.5 mmol في 250 mL = 0.0225 × 106 = 2.385 g ← <b>95.4%</b>.<br><b>(ب)</b> الراسب AgCl (143.5): 0.0287 ÷ 143.5 = 0.2 mmol في 25 mL ← 2 mmol في 250 mL ← NaCl = 0.002 × 58.5 = <b>0.117 g</b>. المجموع 2.385 + 0.117 = 2.502 g ≈ 2.50 g ← النتائج متسقة.<br><b>(ج)</b> التعادل الكامل ينتج H_2_CO_3_ (CO_2_) ذا pH حمضي ≈ 4 يناسبه الميثيل البرتقالي (3.1 – 4.4)، بينما يتغير الفينولفثالين عند pH ≈ 8.3 أي عند تكوّن HCO_3_^-^ فقط (نصف التفاعل).<br><b>(د)</b> HNO_3_ يهدم CO_3_^2-^ حتى لا يترسب Ag_2_CO_3_ فيزيد الراسب خطأً، وعدم استخدام HCl لأنه يضيف Cl^-^ فيترسب AgCl زائد ويُفسد الحساب."]
-];
-const mc=document.getElementById('mcq');let sel={},done=false;
-Q.forEach((q,i)=>{
- if(i==0||i==20){mc.insertAdjacentHTML('beforeend',`<h2>القسم الأول – ${i?'الباب الثاني: التحليل الكيميائي (21–40)':'الباب الأول: العناصر الانتقالية (1–20)'}</h2>`)}
- const o=q[1].split('|').map((t,k)=>({t,c:k==q[2]}));
- for(let k=o.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[o[k],o[j]]=[o[j],o[k]]}
- const d=document.createElement('div');d.className='c q';
- d.innerHTML=`<div><b class="n">${i+1}.</b> ${f(q[0])}</div>`+o.map((x,k)=>`<label data-c="${x.c?1:0}"><input type="radio" name="q${i}" value="${k}"> ${f(x.t)}</label>`).join('')+`<div class="ex"><b>التفسير:</b> ${f(q[3])}</div>`;
- d.addEventListener('change',e=>{sel[i]=e.target.closest('label');upd()});
- mc.appendChild(d)});
-function upd(){document.getElementById('pb').style.width=Object.keys(sel).length/Q.length*100+'%'}
-function fin(){if(done)return;done=true;clearInterval(T);let s=0;
- document.querySelectorAll('.q').forEach((d,i)=>{d.classList.add('done');d.querySelectorAll('input').forEach(x=>x.disabled=true);
-  d.querySelectorAll('label').forEach(l=>{if(l.dataset.c==1)l.classList.add('ok')});
-  if(sel[i]){if(sel[i].dataset.c==1)s++;else sel[i].classList.add('no')}});
- const r=document.getElementById('res');r.style.display='block';
- r.innerHTML=`نتيجة القسم الأول: ${s} / 40 إجابة صحيحة = ${(s*1.5).toFixed(1)} من 60<br><span class="note">راجع التفسير تحت كل سؤال، ثم حل المقالي وقارنه بنموذج الإجابة (40 درجة).</span>`;
- r.scrollIntoView({behavior:'smooth'})}
-document.getElementById('sub').onclick=fin;
-const es=document.getElementById('ess');
-E.forEach((e,i)=>{es.insertAdjacentHTML('beforeend',`<div class="c"><b class="n">السؤال ${i+1} (8 درجات)</b><div>${f(e[0])}</div><details><summary>نموذج الإجابة</summary><div class="m">${f(e[1])}</div></details></div>`)});
-let sec=10800;const tm=document.getElementById('tm');
-const T=setInterval(()=>{sec--;const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;tm.textContent=[h,m,s].map(x=>String(x).padStart(2,'0')).join(':');if(sec<=0)fin()},1000);
-document.getElementById('th').onclick=()=>{const r=document.documentElement;const dk=matchMedia('(prefers-color-scheme:dark)').matches;const cur=r.dataset.theme||(dk?'dark':'light');r.dataset.theme=cur=='dark'?'light':'dark'};
-</script>
+    <header>
+        <div class="hb"><b>امتحان الكيمياء</b><span id="pc">0 / 0</span><button class="s" id="th">☾</button><button
+                id="sb">تسليم</button></div>
+        <div class="bar"><i id="pb"></i></div>
+    </header>
+    <main class="w">
+        <section class="hero">
+            <h1>امتحان الكيمياء – الصف الثالث الثانوى</h1>
+            <div class="chips"><span id="c1"></span><span id="c2"></span></div>
+        </section>
+        <h2>أولاً: أسئلة الاختيار من متعدد</h2>
+        <p class="sub">اختر الإجابة الصحيحة الوحيدة. يظهر التصحيح بعد الضغط على «تسليم».</p>
+        <div id="mq"></div>
+        <h2>ثانياً: الأسئلة المقالية</h2>
+        <p class="sub">أجب بالتفصيل مع إظهار خطوات الحل كاملة فى كراسة الإجابة.</p>
+        <div id="eq"></div>
+        <section id="res" hidden>
+            <div id="sc"></div>
+            <div id="pp" class="sub"></div>
+            <div class="rb"><i id="rb"></i></div>
+            <div id="mp"></div><button id="rs">إعادة الامتحان</button>
+        </section>
+    </main>
+    <script>
+        const Q = [
+            { q: 'عنصر انتقالى X من السلسلة الأولى؛ العزم المغناطيسى لأيونه `X^2+` يساوى `4.90 BM`، وعند أكسدة هذا الأيون إلى `X^3+` يرتفع عزمه المغناطيسى إلى `5.92 BM`. أى العبارات الآتية صحيحة؟', n: '`μ = √(n(n+2)) BM` حيث n عدد الإلكترونات المفردة', o: ['X هو `Cr` لأن `Cr^2+` به أربعة إلكترونات مفردة، وأكسدته إلى `Cr^3+` تزيد عدد الإلكترونات المفردة', 'X هو `Fe`، وسهولة أكسدة `Fe^2+` سببها وصول المستوى `3d` إلى نصف الامتلاء فى `Fe^3+`', 'X هو `Mn` لأن `Mn^2+` نصف ممتلئ، وأكسدته إلى `Mn^3+` تزيد الإلكترونات المفردة', 'X هو `Co` لأن `Co^2+` به أربعة إلكترونات مفردة'], a: 1, e: '4.90 BM تعنى n = 4. المرشحان: `Cr^2+` (`3d^4`) و`Fe^2+` (`3d^6`). `Cr^3+` (`3d^3`) عزمه 3.87 BM فيُستبعد، بينما `Fe^3+` (`3d^5`) عزمه 5.92 BM.' },
+            { q: 'ينتج فرن عالى حديداً زهراً يحتوى على `96 %` حديد بالكتلة (والباقى كربون وشوائب) باختزال كامل للحديد. كتلة خام الهيماتيت (يحتوى `80 %` `Fe_2O_3` نقى بالكتلة) اللازمة لإنتاج `1000 kg` من هذا الحديد الزهر تقترب من:', n: '`Fe = 56` ، `O = 16`', o: ['`1371 kg`', '`1714 kg`', '`1200 kg`', '`2143 kg`'], a: 1, e: 'كتلة Fe = 960 kg ← كتلة `Fe_2O_3` = 960 × 160 ÷ 112 = 1371.4 kg ← كتلة الخام = 1371.4 ÷ 0.8 ≈ 1714 kg.' },
+            { q: 'سُخنت `0.84 g` من برادة الحديد النقى إلى الاحمرار فى تيار من بخار الماء حتى تمام التفاعل، فتحولت كلها إلى مادة صلبة كتلتها `1.16 g`. أى الاختيارات الآتية يعبر عن الناتج الصلب وحجم الهيدروجين المتصاعد عند `STP`؟', n: '`Fe = 56` ، `O = 16` ، حجم المول عند `STP` = `22.4 L`', o: ['الناتج `FeO` ، وحجم الهيدروجين `0.336 L`', 'الناتج `Fe_3O_4` ، وحجم الهيدروجين `0.448 L`', 'الناتج `Fe_2O_3` ، وحجم الهيدروجين `0.504 L`', 'الناتج `Fe_3O_4` ، وحجم الهيدروجين `0.336 L`'], a: 1, e: 'مولات Fe = 0.015. الكتلة المتوقعة للناتج: `FeO` 1.08 g ، `Fe_2O_3` 1.20 g ، `Fe_3O_4` 1.16 g ✓. `3Fe + 4H_2O -> Fe_3O_4 + 4H_2` ← مولات `H_2` = 0.02 ← 0.448 L.' },
+            { q: 'العنصر X انتقالى، والمستوى الفرعى `3d` فى أيونه `X^2+` يحتوى على خمسة إلكترونات. والعنصر Y عدده الذرى يزيد على العدد الذرى لـ X بمقدار 4. النسبة بين العزم المغناطيسى لـ `X^2+` والعزم المغناطيسى لـ `Y^2+` تساوى تقريباً:', n: '`μ = √(n(n+2)) BM`', o: ['`5.0`', '`3.4`', '`2.4`', '`1.7`'], a: 1, e: 'X = Mn (Z = 25) ← Y = Cu (Z = 29). `μ(Mn^2+) = √35 = 5.92` ، `μ(Cu^2+) = √3 = 1.73` ← النسبة ≈ 3.4 (والعدد 5.0 هو نسبة عدد الإلكترونات المفردة فقط).' },
+            { q: 'أُذيب `0.3 mol` من الماجنيتيت `Fe_3O_4` فى حمض كبريتيك مخفف بوفرة، ثم أُضيف إلى المحلول الناتج محلول `K_2Cr_2O_7` المحمض حتى تمام أكسدة الحديد الثنائى فقط. عدد مولات `K_2Cr_2O_7` المستهلكة يساوى:', n: '', o: ['`0.05 mol`', '`0.10 mol`', '`0.15 mol`', '`0.30 mol`'], a: 0, e: '`Fe_3O_4` = `FeO.Fe_2O_3` ← 0.3 mol `Fe^2+` فقط. `Cr_2O_7^2-` يكتسب 6 إلكترونات (ذرتا Cr من +6 إلى +3) ← 0.3 ÷ 6 = 0.05 mol. (الخطأ الشائع اعتبار كل الحديد ثنائياً: 0.9 ÷ 6 = 0.15).' },
+            { q: 'ملح صوديوم صلب أبيض (A) أُضيف إليه `HCl` المخفف فتصاعد غاز نفاذ الرائحة أزال لون برمنجنات البوتاسيوم المحمضة، وتعكر المحلول بمادة صفراء باهتة. وعند إضافة `AgNO_3` إلى محلول A تكوّن راسب أبيض تحول بالتدريج إلى الأصفر ثم البنى ثم الأسود. الملح A هو:', n: '', o: ['`Na_2SO_3`', '`Na_2S_2O_3`', '`Na_2S`', '`Na_2CO_3`'], a: 1, e: '`S_2O_3^2- + 2H^+ -> SO_2↑ + S↓ + H_2O` ← تعكر بالكبريت + غاز `SO_2` يختزل `KMnO_4`. أما `SO_3^2-` فلا يعطى كبريتاً، و`S^2-` يعطى `H_2S` برائحة البيض الفاسد، و`CO_3^2-` يعطى `CO_2` عديم الرائحة.' },
+            { q: 'أُذيب `0.928 g` من مخلوط `Na_2CO_3` و`NaHCO_3` فى الماء وأُكمل الحجم إلى `250 mL`. استهلك `25 mL` من المحلول `14.0 mL` من `HCl` تركيزه `0.100 M` بوجود الميثيل البرتقالى حتى نقطة النهاية. النسبة المئوية لـ `NaHCO_3` بالكتلة فى المخلوط تساوى تقريباً:', n: '`Na = 23` ، `C = 12` ، `O = 16` ، `H = 1`', o: ['`45.7 %`', '`54.3 %`', '`62.5 %`', '`37.5 %`'], a: 1, e: 'مولات HCl للعينة كلها = 0.014. من `2a + b = 0.014` و`106a + 84b = 0.928` ← a = 0.004 (0.424 g) ، b = 0.006 (0.504 g) ← 54.3 %. (والعدد 45.7 % هو نسبة `Na_2CO_3`).' },
+            { q: 'عينة كتلتها `3.00 g` تحتوى على `BaCl_2·2H_2O` و`NaCl` وشوائب خاملة. عند تسخينها حتى ثبات الكتلة فقدت `0.18 g`. ثم أُذيب المتبقى فى الماء وأُضيف `AgNO_3` بوفرة فترسب `4.305 g` من `AgCl`. النسبة المئوية لـ `NaCl` فى العينة تساوى:', n: '`Ba = 137` ، `Cl = 35.5` ، `Na = 23` ، `Ag = 108` ، `H = 1` ، `O = 16`', o: ['`39.0 %`', '`40.7 %`', '`19.5 %`', '`58.5 %`'], a: 0, e: '`H_2O` المفقود 0.18 g = 0.01 mol ← `BaCl_2·2H_2O` = 0.005 mol ← `Cl^-` منه 0.010 mol. `Cl^-` الكلى = 4.305 ÷ 143.5 = 0.030 mol ← `Cl^-` من NaCl = 0.020 mol = 1.17 g ← 39 %.' },
+            { q: 'عويرت `20 mL` من محلول هيدروكسيد الأمونيوم `NH_4OH` مع محلول حمض الكبريتيك `H_2SO_4` تركيزه `0.05 M` فاستهلك `16 mL` عند نقطة النهاية. أى الاختيارات الآتية تحدد تركيز القلوى والدليل الأنسب؟', n: '', o: ['`0.04 M` ، الميثيل البرتقالى', '`0.08 M` ، الميثيل البرتقالى', '`0.08 M` ، الفينولفثالين', '`0.04 M` ، الفينولفثالين'], a: 1, e: '`2NH_4OH + H_2SO_4 -> (NH_4)_2SO_4 + 2H_2O` ← M = (0.05 × 16 × 2) ÷ (20 × 1) = 0.08 M. الملح الناتج حمضى التأثير (قاعدة ضعيفة + حمض قوى) فيناسبه دليل يتغير فى الوسط الحمضى وهو الميثيل البرتقالى.' },
+            { q: 'أُذيب `0.90 g` من مخلوط `FeO` و`Fe_2O_3` فى حمض، ثم أُكسد كل الحديد الثنائى إلى ثلاثى، وتُرسب الحديد كاملاً على هيئة `Fe(OH)_3` وسُخن الراسب حتى ثبات الكتلة فكانت كتلة `Fe_2O_3` الناتج `0.96 g`. النسبة المئوية لـ `FeO` فى المخلوط الأصلى تساوى:', n: '`Fe = 56` ، `O = 16`', o: ['`40 %`', '`60 %`', '`54 %`', '`66.7 %`'], a: 1, e: 'ليكن x كتلة `FeO`: `2FeO -> Fe_2O_3` ← كتلة `Fe_2O_3` الناتجة منه = x × 160 ÷ 144 = 1.111x. المعادلة: (0.90 − x) + 1.111x = 0.96 ← x = 0.54 g ← 60 %.' }
+        ];
+        const E = [
+            { q: 'مركب أخضر فاتح متبلور (A) عند تسخينه بشدة فى غياب الهواء تصاعد منه غازان (B) و(C) وبقى مسحوق أحمر (D). يُختزل (D) بغاز `CO` عند `700 °C` إلى فلز رمادى (E) يذوب فى `HCl` المخفف مع تصاعد غاز (F).', n: '`Fe = 56` ، `S = 32` ، `O = 16` ، `H = 1` ، `Ba = 137` ، حجم المول عند `STP` = `22.4 L`', p: ['(أ) استنتج المواد من (A) إلى (F)، واكتب المعادلات الموزونة لكل تفاعل.', '(ب) سُخنت `27.8 g` من (A) تسخيناً كاملاً. احسب كتلة (E) الناتجة إذا كانت كفاءة الاختزال `80 %`، ثم حجم الغاز (F) عند `STP` الناتج من ذوبان (E) فى حمض بوفرة.', '(جـ) مُرر الخليط الغازى الناتج من تسخين `27.8 g` من (A) فى محلول `BaCl_2` المحمض بـ `HCl` بوفرة. احسب كتلة الراسب المتكون، واكتب صيغته، وفسر عدم تكوّن راسب من الغاز الآخر.', '(د) يتحول لون محلول (A) تدريجياً إلى الأصفر البنى عند تركه فى الهواء؛ فسر ذلك إلكترونياً، ثم اذكر كاشفاً واحداً يميز كل نوع من أيونى الحديد، وما الذى يتكون مع كل منهما.'] },
+            { q: 'مخلوط صلب كتلته `4.54 g` يتكون من `Na_2CO_3·10H_2O` و`NaHCO_3` فقط. سُخن المخلوط بشدة حتى ثبات الكتلة فتحول كله إلى `Na_2CO_3` اللامائى كتلته `2.12 g`.', n: '`Na = 23` ، `C = 12` ، `O = 16` ، `H = 1`', p: ['(أ) اكتب معادلتى التسخين لكل مكون.', '(ب) احسب عدد مولات كل مكون فى المخلوط، والنسبة المئوية لـ `NaHCO_3` بالكتلة.', '(جـ) أُذيب `Na_2CO_3` الناتج فى الماء وأُكمل إلى `250 mL`. احسب حجم محلول `HCl` تركيزه `0.1 M` اللازم لمعايرة `25 mL` من هذا المحلول، مع تحديد الدليل المناسب ولون المحلول عند نقطة النهاية.', '(د) احسب النسبة المئوية الكتلية للماء الكلى المتصاعد (ماء التبلر + الماء الناتج من تحلل `NaHCO_3`) من كتلة المخلوط الأصلى، وكتلة `CO_2` المتصاعد.'] },
+            { q: 'أُذيب `2.32 g` من الماجنيتيت `Fe_3O_4` النقى فى حمض كبريتيك مخفف بوفرة، ثم أُضيف إلى المحلول محلول `KMnO_4` تركيزه `0.1 M` المحمض تدريجياً حتى ظهور اللون الوردى الدائم. بعد ذلك أُضيف `NH_4Cl` ثم `NH_4OH` بوفرة فترسب الحديد كله، ورُشح الراسب وسُخن بشدة حتى ثبات الكتلة.', n: '`Fe = 56` ، `O = 16` ، `H = 1`', p: ['(أ) اكتب معادلة إذابة `Fe_3O_4` فى الحمض، وأوجد عدد مولات `Fe^2+` و`Fe^3+` بعد الإذابة.', '(ب) اكتب معادلة التفاعل الموزونة مع `KMnO_4` المحمض، وأوجد حجمه المستهلك.', '(جـ) احسب كتلة الناتج النهائى بعد التسخين واكتب صيغته، وفسر لماذا تزيد كتلته على كتلة العينة الأصلية، مع حساب مقدار الزيادة.', '(د) لماذا يُضاف `NH_4Cl` قبل `NH_4OH`؟ وما مصير أيونات `Mn^2+` الناتجة؟ وكيف يمكن الكشف عنها فى الراشح؟', '(هـ) فسر بالتركيب الإلكترونى سبب سهولة أكسدة `Fe^2+` مقارنة بـ `Mn^2+`.'] }
+        ];
+        const F = s => (s || '').replace(/`([^`]+)`/g, (_, t) => '<span class="f">' + t.replace(/<=>/g, '⇌').replace(/->/g, '→').replace(/\^([0-9]*[+-]?)/g, (m, x) => '<sup>' + x.replace('-', '−') + '</sup>').replace(/_([0-9]+)/g, '<sub>$1</sub>') + '</span>');
+        const $ = s => document.querySelector(s), A = {}, L = 'أبجد'; let D = 0;
+        function U() { const n = Object.keys(A).length; $('#pc').textContent = n + ' / ' + Q.length; $('#pb').style.width = (Q.length ? n / Q.length * 100 : 0) + '%' }
+        function R() {
+            D = 0; for (const k in A) delete A[k];
+            $('#c1').textContent = Q.length + ' سؤال اختيار من متعدد'; $('#c2').textContent = E.length + ' أسئلة مقالية';
+            $('#mq').innerHTML = Q.map((x, i) => '<article class="c" id="q' + i + '"><div class="h"><span class="n">' + (i + 1) + '</span><div class="t">' + F(x.q) + '</div></div>' + (x.n ? '<div class="nt"><b>ملحوظات:</b> ' + F(x.n) + '</div>' : '') + x.o.map((t, j) => '<label class="o"><input type="radio" name="q' + i + '" value="' + j + '"><i>' + L[j] + '</i><span>' + F(t) + '</span></label>').join('') + '<div class="ex">' + F(x.e) + '</div></article>').join('');
+            $('#eq').innerHTML = E.map((x, i) => '<article class="c"><div class="h"><span class="n">س' + (i + 1) + '</span><div class="t">' + F(x.q) + '</div></div>' + (x.n ? '<div class="nt"><b>ملحوظات:</b> ' + F(x.n) + '</div>' : '') + x.p.map(p => '<p class="p">' + F(p) + '</p>').join('') + '</article>').join('');
+            $('#res').hidden = true; U()
+        }
+        $('#mq').addEventListener('change', e => { if (D) return; const i = +e.target.name.slice(1), j = +e.target.value; A[i] = j; document.querySelectorAll('[name=q' + i + ']').forEach(r => r.closest('label').classList.toggle('sel', +r.value === j)); U() });
+        function S() {
+            if (D) return; D = 1; let s = 0;
+            Q.forEach((x, i) => { const c = $('#q' + i), ls = c.querySelectorAll('.o'); ls[x.a].classList.add('ok'); if (A[i] === x.a) s++; else if (A[i] !== undefined) ls[A[i]].classList.add('no'); c.classList.add('done'); c.querySelectorAll('input').forEach(r => r.disabled = true) });
+            const p = Math.round(s / Q.length * 100), m = Q.length - Object.keys(A).length;
+            $('#sc').textContent = s + ' / ' + Q.length; $('#pp').textContent = p + '%' + (m ? ' – لم تُجب عن ' + m + ' سؤال' : ''); $('#rb').style.width = p + '%';
+            $('#mp').innerHTML = Q.map((x, i) => '<a href="#q' + i + '" class="' + (A[i] === undefined ? '' : A[i] === x.a ? 'ok' : 'no') + '">' + (i + 1) + '</a>').join('');
+            $('#res').hidden = false; $('#res').scrollIntoView({ behavior: 'smooth' })
+        }
+        $('#sb').onclick = S; $('#rs').onclick = () => { R(); scrollTo({ top: 0, behavior: 'smooth' }) };
+        $('#th').onclick = () => { const d = document.documentElement, k = d.dataset.theme ? d.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches; d.dataset.theme = k ? 'light' : 'dark' };
+        R();
+    </script>
 </body>
+
 </html>
